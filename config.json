@@ -1,0 +1,9 @@
+{
+  "serverHost": "nightnob.aternos.me",
+  "serverPort": 41809,
+  "botUsername": "NightNobBot",
+  "botCount": 5,
+  "version": "1.21.1",
+  "auth": "offline"
+}
+
